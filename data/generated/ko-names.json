@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-10-26T08:42:36.166Z",
+ "generatedAt": "2026-11-23T12:03:50.754Z",
  "source": "https://github.com/PokeAPI/pokeapi data/v2/csv",
  "species": {
   "1": "이상해씨",
@@ -1929,7 +1929,26 @@
   "supercellslam": "썬더다이브",
   "psychicnoise": "사이코노이즈",
   "upperhand": "기선제압",
-  "malignantchain": "악독사슬"
+  "malignantchain": "악독사슬",
+  "nihillight": "니힐레이저",
+  "shadowrush": "다크러시",
+  "shadowblast": "다크블라스트",
+  "shadowblitz": "다크어택",
+  "shadowbolt": "다크볼트",
+  "shadowbreak": "다크브레이크",
+  "shadowchill": "다크칠",
+  "shadowend": "다크엔드",
+  "shadowfire": "다크파이어",
+  "shadowrave": "다크레이브",
+  "shadowstorm": "다크스톰",
+  "shadowwave": "다크웨이브",
+  "shadowdown": "다크다운",
+  "shadowhalf": "다크하프",
+  "shadowhold": "다크홀드",
+  "shadowmist": "다크미스트",
+  "shadowpanic": "다크패닉",
+  "shadowshed": "다크셰드",
+  "shadowsky": "다크스카이"
  },
  "abilities": {
   "stench": "악취",
@@ -2241,7 +2260,10 @@
   "piercingdrill": "관통드릴",
   "dragonize": "드래곤스킨",
   "megasol": "메가솔라",
-  "spicyspray": "하바네로분출"
+  "spicyspray": "하바네로분출",
+  "eelevate": "천정부지",
+  "firemane": "불꽃의갈기",
+  "auraguard": "파동의방호"
  },
  "items": {
   "masterball": "마스터볼",

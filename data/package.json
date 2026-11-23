@@ -16,6 +16,6 @@
     "fetch:champions-moves": "node scripts/fetch-champions-moves.mjs"
   },
   "dependencies": {
-    "@pkmn/dex": "^0.10.11"
+    "@pkmn/dex": "^0.11.0"
   }
 }
