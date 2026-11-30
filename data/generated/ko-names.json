@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-23T12:03:50.754Z",
+ "generatedAt": "2026-11-30T13:15:20.711Z",
  "source": "https://github.com/PokeAPI/pokeapi data/v2/csv",
  "species": {
   "1": "이상해씨",
@@ -4195,6 +4195,7 @@
   "reddish": "레드 플레이트",
   "whitedish": "화이트 플레이트",
   "yellowdish": "옐로 플레이트",
+  "rotostick": "로토무셀카봉",
   "tealstylecard": "멋쟁이카드 그린",
   "tealmask": "벽록의가면",
   "glimmeringcharm": "반짝이는부적",
@@ -4212,6 +4213,7 @@
   "geniusmochi": "지력떡",
   "clevermochi": "정신력떡",
   "swiftmochi": "순발력떡",
+  "freshstartmochi": "순백떡",
   "ekansfang": "아보의이빨",
   "sandshrewclaw": "모래두지의발톱",
   "cleffafur": "삐의털",
